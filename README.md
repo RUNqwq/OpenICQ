@@ -8,7 +8,7 @@ QQ 的 LSPosed 模块
 [![LSPosed API](https://img.shields.io/badge/LSPosed-API%20102-6E4AFF)](#)
 [![License](https://img.shields.io/badge/License-CC0%201.0-lightgrey)](LICENSE.md)
 
-> 英文看不懂 GitHub 太难用 所以完整源码传到了网盘：[123盘](https://www.123pan.com/s/eJWtVv-2g3E)
+> 源码在网盘也有一份：[123盘](https://www.123pan.com/s/eJWtVv-2g3E)
 
 </div>
 
