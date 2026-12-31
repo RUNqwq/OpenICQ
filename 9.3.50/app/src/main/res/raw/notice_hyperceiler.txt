@@ -1,0 +1,6 @@
+HyperCeiler About background shader
+Source: https://github.com/ReChronoRain/HyperCeiler
+Local upstream path: app/src/main/res/raw/bg_frag.glsl
+The shader resource is copied without modifications from the supplied source tree.
+The Compose host and parameter binding are adapted for OpenICQ.
+See META-INF/LICENSE-HyperCeiler.txt for the upstream license.
