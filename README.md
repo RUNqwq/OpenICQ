@@ -1,5 +1,8 @@
 # OpenICQ QQ Hook 源码
 
+看不懂英文 GitHub太难用了 所以我把源代码上传到了网盘里
+[自己找](https://www.123pan.com/s/eJWtVv-2g3E)
+
 这里公开 OpenICQ 的 QQ Hook 源码和相关配置定义 不包含完整 OpenICQ 应用 不能直接从本仓库构建完整 APK
 
 ## 源码目录
