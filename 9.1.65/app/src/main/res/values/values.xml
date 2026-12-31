@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">OpenICQ</string>
+    <string name="module_description">把QQ拼好给你~</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowBackground">@android:color/white</item>
+    </style>
+</resources>
